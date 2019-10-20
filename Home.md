@@ -104,4 +104,4 @@ It can be used to open and close menus and check if menu is open:
             }
         }
 ```
-**Note:* For all new updates it is advised to create new scripts instead of changing the package scripts.**
+**Note:* For all new updates it is advised to create new scripts instead of changing the package scripts.
