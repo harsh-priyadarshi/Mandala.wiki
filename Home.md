@@ -17,7 +17,7 @@
 
 ![](https://github.com/harsh-priyadarshi/Mandala/blob/master/Images/Menu.png)
 
-4. Expand the item list and assign menu name, text, path (optional) and sprite (optional) for each item.
+4. Expand the item list and assign menu name, text, command (optional), path (optional) and sprite (optional) for each item.
 
 ### Assigning Resources
 Each experience has its dependencies. Select each experience to assign the resources required.
