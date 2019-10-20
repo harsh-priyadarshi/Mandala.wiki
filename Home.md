@@ -4,8 +4,8 @@
 1. Unity Version: Unity 2019.1.2f1 (64-bit) and above
 
 ### Setup
-1. Install TextMesh Pro
-2. Import Oculus Integration
+1. Install TextMesh Pro.
+2. Import Oculus Integration.
 3. Import VRExperience_v1.0.0f
 4. Open Fordi > ExperienceMachine > Scenes > SampleScene for demo. This can be used as main menu scene.
 5. To use and existing scene as a experience scene drop  Fordi > ExperienceMachine > Resources > ExperienceMachine.prefab in it.
