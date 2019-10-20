@@ -25,7 +25,7 @@ Each experience has its dependencies. Select each experience to assign the resou
 ![](https://github.com/harsh-priyadarshi/Mandala/blob/master/Images/ResourcesPopulation.png)
 1. For mandala experience, enter the mandala scene name in place of mandala name.
 2. Enter scene name as location name in location resources.
-Note: For each mandala or location resource there must be a scene in the build index with exact same name. Also, make sure to assign correct type for each resource.
+Note: For each mandala or location resource there must be a scene in the build setting with exact same name. Also, make sure to assign correct type for each resource.
 
 ### User Interface Customisation
 1. The user interface is fully customizable.
