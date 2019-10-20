@@ -67,7 +67,7 @@ It can be used to open and close menus and check if menu is open:
 1. Create a class `NewExperience.cs` extending `Gameplay.cs`.
 2. Extend the `ExperienceType` enum to include a type for this new experience. Make sure you don't change the order of types.
 3. Create an empty gameobject inside Experiences of ExperieinceMachine prefab and attach the `NewExperience.cs` on it.
-4. Create a new variable inside `ExperienceMachine.cs` for this new experience. Initialise it in awake and update `GetExperience` methods.
+4. Create a new variable inside `ExperienceMachine.cs` for this new experience. Initialise it in `Awake` and update `GetExperience` methods.
 
 ```C#
         public IExperience GetExperience(ExperienceType experience)
@@ -104,5 +104,4 @@ It can be used to open and close menus and check if menu is open:
             }
         }
 ```
-
-
+**Note:* For all new updates it is advised to create new scripts instead of changing the package scripts.**
