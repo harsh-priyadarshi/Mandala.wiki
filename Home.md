@@ -8,7 +8,7 @@
 2. Import Oculus Integration.
 3. Import VRExperience_v1.0.0f
 4. Open Fordi > ExperienceMachine > Demo > Scenes > Home for demo. This can be used as main menu scene.
-5. To use and existing scene as a experience scene drop  Fordi > ExperienceMachine > Resources > ExperienceMachine.prefab in it.
+5. To use an existing scene as a experience scene drop  Fordi > ExperienceMachine > Resources > ExperienceMachine.prefab in it.
 
 ### Populating Experience Specific Menu
 1. Open Fordi > ExperienceMachine > Resources > ExperienceMachine.prefab
